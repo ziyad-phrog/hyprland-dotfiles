@@ -1,0 +1,19 @@
+/* Heath Theme - Rofi Colors */
+
+* {
+    /* Deep Shadow Purple (Background) */
+    background:                  #2d362d; 
+    
+    /* Off-white/Silver (Text) */
+    foreground:                  #e0eadd; 
+    
+    /* Master Sword Blue/Purple (Selection) */
+    selected-background:         #4c1d95; 
+    
+    /* Triforce Gold (Borders and Scrollbar handle) */
+    bordercolor:                 #c5a059; 
+    select:                      #c5a059; 
+    
+    /* Transparent helper for selection */
+    background-alt:              #343e34;
+}
